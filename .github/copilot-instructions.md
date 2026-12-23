@@ -45,7 +45,7 @@ Always reference these instructions first and fallback to search or bash command
   - Examples: `Example/IQKeyboardToolbarManager/` (Swift) and `Example/IQKeyboardToolbarManager_ObjcExample/` (Objective-C)
 
 - **Always validate that changes maintain**:
-  - iOS 13.0+ platform requirement
+  - iOS 15.0+ platform requirement
   - Swift 5.7+ compatibility  
   - Both Swift and Objective-C API compatibility
   - UIKit framework dependency structure
@@ -160,7 +160,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 ## Project Metadata
 
-- **Platform**: iOS 13.0+
+- **Platform**: iOS 15.0+
 - **Swift Version**: 5.7, 5.8, 5.9
 - **License**: MIT (see LICENSE file)
 - **Author**: Iftekhar Qurashi (hack.iftekhar@gmail.com)

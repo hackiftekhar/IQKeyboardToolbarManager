@@ -19,7 +19,7 @@ To run the example project, clone the repo, and run `pod install` from the Examp
 
 IQKeyboardToolbarManager is available through [Swift Package Manager](https://swift.org/package-manager/). 
 
-**Requirements:** iOS 13.0+, Swift 5.7+
+**Requirements:** iOS 15.0+, Swift 5.7+
 
 #### Using Xcode:
 1. In Xcode, go to `File` → `Add Package Dependencies...`
